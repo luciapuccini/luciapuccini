@@ -6,7 +6,7 @@ const steps = [
     href: "#nimble-1",
   },
   {
-    role: "Software Engineer II",
+    role: "Software Engineer",
     company: "Gartner",
     period: "2021–2025",
     href: "#gartner-1",
@@ -16,6 +16,12 @@ const steps = [
     company: "Consulting",
     period: "Present",
     href: "#consulting",
+  },
+  {
+    role: "Software Engineer",
+    company: "MediaMarkt",
+    period: "Nov 2026–Present",
+    href: "#mediamarkt",
   },
 ];
 

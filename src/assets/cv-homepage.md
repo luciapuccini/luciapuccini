@@ -2,18 +2,26 @@
 
 Software Engineer
 
-Software Engineer with 8 years of experience building high-performance web applications. Deep expertise in React, Next.js, TypeScript, and frontend architecture in production front-end applications. Proven track record in web performance optimization, technical SEO, cross-functional collaboration, and delivering data-driven features. Passionate about leveraging AI to automate workflows and enhance user experience.
+Software Engineer with 8 years building high-performance web products. I lead frontend architecture, web performance and AI/LLM integration and connect technical decisions to product and growth metrics.
 
 
 ## Timeline
 
-- Software Engineer, Consulting (Present)
-- Software Engineer II, Gartner (2021–2025)
+- Software Engineer, MediaMarkt (Nov 2026–Present)
+- Freelance Consulting, Self-employed (Present)
+- Software Engineer, Gartner (Oct 2021–Dec 2025)
 - Frontend Engineer, Nimble.LA (2018–2021)
 
 ## Experience
 
 ### Software Engineer
+
+**MediaMarkt**
+**Nov 2026 – Present**
+
+Part of the main product detail page team. Maintenance, support for A/B experimentation, performance upgrades, and support for AI agentic development features.
+
+### Freelance Consulting
 
 **Self-employed**
 **Present**
@@ -24,7 +32,7 @@ Selected consulting work for small businesses. Some client projects are showcase
 - Built and shipped production web applications with Next.js, TypeScript, and full ownership of infrastructure and CI/CD pipelines.
 - Delivered end-to-end features integrating third-party APIs, CMS platforms, and automated notification systems.
 
-**Stack:** React, TypeScript, Cloudflare, GitHub Actions, Claude code, AI LLM providers, Postgres, Next.js.
+**Stack:** React, TypeScript, Cloudflare, GitHub Actions, Claude Code, AI LLM providers, Postgres, Next.js.
 
 ### Software Engineer
 
@@ -44,11 +52,11 @@ Platform to unify users across four Gartner Digital Markets properties (Capterra
 
 GetApp is a software discovery platform serving millions of users, helping businesses find, compare, and read user reviews about B2B software solutions.
 
-I focused on the Next.js website, working closely with product, design, and marketing, to improve the organic growth metrics and paid campaigns. Every feature release was carefully measured through A/B Experimentation.
+I focused on the Next.js website, working closely with product, design, and marketing, to improve the organic growth metrics and paid campaigns. Every feature release was carefully measured through A/B experimentation.
 
 - Cross-domain brainstorming sessions across Gartner Digital Markets, leading to the implementation of generative AI summaries from user reviews to boost organic traffic.
 - Drove technical SEO and web performance efforts with significant increase in CWV metrics, leveraging Next.js advanced rendering patterns.
-- Delivered an AI chatbot proof-of-concept, using Retrieval-Augmented Generation (RAG)OpenAI API, Pinecone vector database, and LangChain/LangGraph for orchestration, Vite frontend interface styled in Tailwind Css and Backend in Python. Deployed docker containers in AWS EC2.
+- Delivered an AI chatbot proof-of-concept, using Retrieval-Augmented Generation (RAG), OpenAI API, Pinecone vector database, and LangChain/LangGraph for orchestration, Vite frontend interface styled in Tailwind CSS and backend in Python. Deployed Docker containers in AWS EC2.
 
 **Stack:** Next.js, React, TypeScript, SASS modules, GTM, GA, LaunchDarkly, Redis, Cloudflare, DebugBear, Percy, GraphQL, AWS S3.
 
@@ -60,7 +68,7 @@ I focused on the Next.js website, working closely with product, design, and mark
 
 UpdateAI is an AI-powered platform designed to enhance customer success teams' productivity by automating meeting notes, insights, and follow-ups, enabling better decision-making. We were among the first teams to integrate with Zoom's beta extension APIs, collaborating directly with their team on the integration.
 
-The electron plugin captured real-time meeting audio via WebSockets, streamed it to our backend for AI analysis, and delivered meeting summaries, talking points, insights, and action items.
+The Electron plugin captured real-time meeting audio via WebSockets, streamed it to our backend for AI analysis, and delivered meeting summaries, talking points, insights, and action items.
 
 Supported the Data team by building a feedback dashboard to review text-digested audio chunks and help train the AI model in its early stages.
 
@@ -72,9 +80,9 @@ A software factory in Los Angeles focused on helping startups validate and scale
 
 - Collaborated in cost-efficient MVPs to validate startup ideas in early stages, leveraging newest technologies and practices.
 - Delivered multiple products across different domains in a fast-paced environment, iterating quickly as part of agile teams.
-- Gained experience with multiple client solutions: mobile hybrid apps, desktop applications, web applications
+- Gained experience with multiple client solutions: mobile hybrid apps, desktop applications, web applications.
 
-**Stack:** React.JS, Node.JS, Styled-Components, Formik, Typescript, Redux, Graphql React-Native
+**Stack:** React.js, Node.js, Styled-components, Formik, TypeScript, Redux, GraphQL, React Native.
 
 ## Technical Skills
 
@@ -102,7 +110,7 @@ Agile, Jira, Datadog, Slack, Code Reviews, Technical Specifications, Cross-funct
 
 ### Education
 
-Degree in Engineering Information Systems at National Technological University ("Universidad Tecnologica Nacional" - UTN), Rosario, Argentina
+Degree in Engineering Information Systems at National Technological University ("Universidad Tecnológica Nacional" - UTN), Rosario, Argentina
 
 ### Languages
 

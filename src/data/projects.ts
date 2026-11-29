@@ -12,7 +12,7 @@ export const projects: Project[] = [
     name: "CYS Electronics",
     url: "https://cyselectronics.netlify.app/",
     description:
-      "Corporate Marketing site for electronics company. Contact form with spam protection via Netlify Forms",
+      "Corporate marketing site for an electronics company. Contact form with spam protection via Netlify Forms.",
     stack: ["React", "TypeScript", "Vite", "Styled-components", "Netlify"],
     screenshot: "/images/cyselectronics.webp",
   },
@@ -40,7 +40,7 @@ export const projects: Project[] = [
       "Cloudflare",
       "Vercel AI SDK",
       "TypeScript",
-      "Tailwind v4",
+      "Tailwind CSS v4",
       "shadcn/radix UI",
     ],
     screenshot: "/images/strengthsync.webp",

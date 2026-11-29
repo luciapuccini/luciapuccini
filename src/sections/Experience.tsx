@@ -1,7 +1,20 @@
 const Experience = () => (
   <section className="experience" id="experience">
-    <article className="project-card" id="consulting">
+    <article className="project-card" id="mediamarkt">
       <h3 className="project-card__title">Software Engineer</h3>
+      <p className="project-card__meta">
+        <span className="project-card__role">MediaMarkt</span>
+        <span className="project-card__project">Nov 2026 – Present</span>
+      </p>
+      <p>
+        Part of the main product detail page team. Maintenance, support for A/B
+        experimentation, performance upgrades, and support for AI agentic
+        development features.
+      </p>
+    </article>
+
+    <article className="project-card" id="consulting">
+      <h3 className="project-card__title">Freelance Consulting</h3>
       <p className="project-card__meta">
         <span className="project-card__role">Self-employed</span>
         <span className="project-card__project">Present</span>
@@ -46,7 +59,7 @@ const Experience = () => (
       </ul>
       <p className="project-card__stack">
         <b>Stack:</b> React, TypeScript, Cloudflare, GitHub Actions, Claude
-        code, AI LLM providers, Postgres, Next.js.
+        Code, AI LLM providers, Postgres, Next.js.
       </p>
     </article>
 
@@ -103,7 +116,7 @@ const Experience = () => (
       <p>
         I focused on the Next.js website, working closely with product, design,
         and marketing, to improve the organic growth metrics and paid campaigns.
-        Every feature release was carefully measured through A/B Experimentation.
+        Every feature release was carefully measured through A/B experimentation.
       </p>
       <ul>
         <li>
@@ -118,9 +131,9 @@ const Experience = () => (
         </li>
         <li>
           Delivered an AI chatbot proof-of-concept, using Retrieval-Augmented
-          Generation (RAG)OpenAI API, Pinecone vector database, and
+          Generation (RAG), OpenAI API, Pinecone vector database, and
           LangChain/LangGraph for orchestration, Vite frontend interface styled
-          in Tailwind Css and Backend in Python. Deployed docker containers in
+          in Tailwind CSS and backend in Python. Deployed Docker containers in
           AWS EC2.
         </li>
       </ul>
@@ -144,7 +157,7 @@ const Experience = () => (
         directly with their team on the integration.
       </p>
       <p>
-        The electron plugin captured real-time meeting audio via WebSockets,
+        The Electron plugin captured real-time meeting audio via WebSockets,
         streamed it to our backend for AI analysis, and delivered meeting
         summaries, talking points, insights, and action items.
       </p>
@@ -181,12 +194,12 @@ const Experience = () => (
         </li>
         <li>
           Gained experience with multiple client solutions: mobile hybrid apps,
-          desktop applications, web applications
+          desktop applications, web applications.
         </li>
       </ul>
       <p className="project-card__stack">
-        <b>Stack:</b> React.JS, Node.JS, Styled-Components, Formik, Typescript,
-        Redux, Graphql React-Native
+        <b>Stack:</b> React.js, Node.js, Styled-components, Formik, TypeScript,
+        Redux, GraphQL, React Native.
       </p>
     </article>
   </section>

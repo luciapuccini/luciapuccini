@@ -20,7 +20,7 @@ const steps = [
   {
     role: "Software Engineer",
     company: "MediaMarkt",
-    period: "Nov 2026–Present",
+    period: "Oct 2026–Present",
     href: "#mediamarkt",
   },
 ];

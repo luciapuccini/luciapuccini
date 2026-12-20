@@ -7,7 +7,7 @@ Software Engineer with 8 years building high-performance web products. I lead fr
 
 ## Timeline
 
-- Software Engineer, MediaMarkt (Nov 2026–Present)
+- Software Engineer, MediaMarkt (Oct 2026–Present)
 - Freelance Consulting, Self-employed (Present)
 - Software Engineer, Gartner (Oct 2021–Dec 2025)
 - Frontend Engineer, Nimble.LA (2018–2021)
@@ -17,7 +17,7 @@ Software Engineer with 8 years building high-performance web products. I lead fr
 ### Software Engineer
 
 **MediaMarkt**
-**Nov 2026 – Present**
+**Oct 2026 – Present**
 
 Part of the main product detail page team. Maintenance, support for A/B experimentation, performance upgrades, and support for AI agentic development features.
 

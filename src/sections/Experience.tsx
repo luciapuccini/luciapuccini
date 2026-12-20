@@ -4,7 +4,7 @@ const Experience = () => (
       <h3 className="project-card__title">Software Engineer</h3>
       <p className="project-card__meta">
         <span className="project-card__role">MediaMarkt</span>
-        <span className="project-card__project">Nov 2026 – Present</span>
+        <span className="project-card__project">Oct 2026 – Present</span>
       </p>
       <p>
         Part of the main product detail page team. Maintenance, support for A/B

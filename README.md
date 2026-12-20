@@ -20,7 +20,7 @@ design, QA, and backend teams. EU citizen · English & Spanish · Open to reloca
 
 ## Experience
 
-- **Software Engineer — MediaMarkt** (Nov 2026–Present)
+- **Software Engineer — MediaMarkt** (Oct 2026–Present)
   Part of the main product detail page team: maintenance, A/B experimentation
   support, performance upgrades, and support for AI agentic development
   features.
